@@ -20,82 +20,31 @@
     .price { font-weight: 700; color: #6d4c41; white-space: nowrap; }
     .info-box { background: #faf6f2; padding: 14px; border-radius: 12px; font-size: 14px; line-height: 1.6; }
     .info-box a { color: inherit; }
+    .ogohlantirish { margin-top: 16px; background: #faf6f2; padding: 14px; border-radius: 12px; font-size: 14px; line-height: 1.6; text-align: center; }
     .tolov-sarlavha { margin-top: 24px; }
-    .tolov { margin-top: 12px; text-align: center; }
-    .tolov-matn { font-size: 14px; line-height: 1.5; }
-    .tolov-qr { display: block; width: 180px; height: 180px; object-fit: contain; margin: 14px auto; padding: 8px; background: #fff; border: 1px solid #e5e5e5; border-radius: 12px; }
+
+    /* Payme QR bloki */
+    .payme-box { max-width: 340px; margin: 20px auto; padding: 24px 20px; background: #111; color: #fff; border-radius: 20px; text-align: center; box-shadow: 0 8px 30px rgba(0,0,0,.45); }
+    .payme-box h3 { margin: 0 0 6px; font-size: 22px; letter-spacing: 1px; }
+    .payme-box p { margin: 0 0 16px; font-size: 14px; color: #bbb; }
+    .payme-qr { background: #fff; padding: 14px; border-radius: 16px; display: inline-block; }
+    .payme-qr img { width: 220px; height: 220px; object-fit: contain; display: block; }
+    .payme-btn { display: block; margin-top: 16px; padding: 12px; background: #00b383; color: #fff; text-decoration: none; border-radius: 12px; font-weight: bold; }
+    .payme-btn:hover { background: #009970; }
+    .payme-os { margin-top: 18px; font-size: 15px; letter-spacing: 1px; color: #fff; }
+    .payme-os + .payme-btn { margin-top: 8px; }
+    .payme-btn.ios { background: #2f2f2f; border: 1px solid #555; }
+    .payme-btn.ios:hover { background: #444; }
+
+    /* Kartalar */
+    .kartalar-sarlavha { margin-top: 20px; text-align: center; font-size: 18px; }
     .karta { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-top: 10px; }
     .karta span { font-size: 18px; font-weight: bold; letter-spacing: 1px; }
     .karta button { padding: 8px 16px; border: none; border-radius: 10px; background: #222; color: #fff; font-size: 14px; cursor: pointer; }
-    .egasi { margin-top: 10px; font-weight: 600; }
-    .eslatma { margin-top: 14px; font-size: 14px; line-height: 1.7; }
-    .ogohlantirish { margin-top: 16px; background: #faf6f2; padding: 14px; border-radius: 12px; font-size: 14px; line-height: 1.6; text-align: center; }
-    .btn { display: block; width: 100%; margin-top: 12px; padding: 12px; border: none; border-radius: 12px; background: #3e2723; color: #fff; font-size: 15px; text-align: center; text-decoration: none; cursor: pointer; }
-    .btn.yashil { background: #00b5a5; }
-    .btn.google { background: #4285f4; }
-
-    /* (Qr code uchun) */
-    .qr-grid { display: flex; justify-content: center; gap: 14px; margin: 14px 0; flex-wrap: wrap; }
-    .qr-item { width: 150px; text-align: center; text-decoration: none; color: #2c1e16; }
-    .qr-item img { display: block; width: 150px; height: 150px; object-fit: contain; padding: 8px; background: #fff; border: 1px solid #e5e5e5; border-radius: 12px; }
-    .qr-item div { margin-top: 8px; padding: 8px; border-radius: 10px; background: #00b5a5; color: #fff; font-size: 14px; font-weight: 600; }
-    .qr-item.click div { background: #1a73e8; }
-    <!-- ===== PAYME QR BLOKI ===== -->
-<style>
-  .payme-box {
-    max-width: 340px;
-    margin: 30px auto;
-    padding: 24px 20px;
-    background: #111;
-    color: #fff;
-    border-radius: 20px;
-    text-align: center;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
-    font-family: Arial, sans-serif;
-  }
-
-  .payme-box h3 {
-    margin: 0 0 6px;
-    font-size: 22px;
-    letter-spacing: 1px;
-  }
-
-  .payme-box p {
-    margin: 0 0 16px;
-    font-size: 14px;
-    color: #bbb;
-  }
-
-  .payme-qr {
-    background: #fff; /* QR oq fonda bo'lishi shart, aks holda skanerlanmaydi */
-    padding: 14px;
-    border-radius: 16px;
-    display: inline-block;
-  }
-
-  .payme-qr img {
-    width: 220px;
-    height: 220px;
-    object-fit: contain;
-    display: block;
-  }
-
-  .payme-btn {
-    display: block;
-    margin-top: 16px;
-    padding: 12px;
-    background: #00b383;
-    color: #fff;
-    text-decoration: none;
-    border-radius: 12px;
-    font-weight: bold;
-  }
-
-  .payme-btn:hover {
-    background: #009970;
-  }
-</style>
-
+    .egasi { margin-top: 12px; font-weight: 600; text-align: center; }
+    .eslatma { margin-top: 14px; font-size: 14px; line-height: 1.7; text-align: center; }
+    .muallif { margin-top: 16px; font-size: 14px; text-align: center; }
+    .brend { margin-top: 14px; text-align: center; font-weight: 700; letter-spacing: 2px; color: #3e2723; }
   </style>
 </head>
 <body>
@@ -115,9 +64,9 @@
         <li class="menu-item"><span>Soqol olish</span><span class="price">60 000 so'm</span></li>
         <li class="menu-item"><span>Yuzni tozalash</span><span class="price">100 000 so'm</span></li>
         <li class="menu-item"><span>Bolalar sochini kesish</span><span class="price">80 000-100 000 so'm</span></li>
-        <li class="menu-item"><span>Boshni proffesional massaj qilish</span><span class="price">100 000 so'm</span></li>
-        <li class="menu-item"><span>Soch-soqol-maska barcha xizmtlar</span><span class="price">300 000-400 000 so'm</span></li>
-        <li class="menu-item"><spa>Kuyov sochni olish </spa></span><span class="price">50 - 100 $</span></li>
+        <li class="menu-item"><span>Boshni professional massaj qilish</span><span class="price">100 000 so'm</span></li>
+        <li class="menu-item"><span>Soch-soqol-maska barcha xizmatlar</span><span class="price">300 000-400 000 so'm</span></li>
+        <li class="menu-item"><span>Kuyov sochini olish</span><span class="price">50 - 100 $</span></li>
       </ul>
 
       <div class="info-box">
@@ -132,52 +81,53 @@
       </div>
 
       <h2 class="section-title tolov-sarlavha">To'lov</h2>
-      
-    <div class="payme-box">
-    <h3>Payme orqali to'lov</h3>
-    <p>QR kodni Payme ilovasida skanerlang</p>
 
-    <div class="payme-qr">
-    <img src="foto.png" alt="Payme QR kodi">
-    </div>
-       <h4>Android</h4>
-    <a class="payme-btn" href="https://payme.uz" target="_blank">Payme ilovasini ochish</a>
-    </div>
-       
-      <h4>Kartlarim</h4>
-        <div class="karta">
-          <span id="karta1">9860 2601 0933 5539</span>
-          <button type="button" data-target="karta1">Nusxalash</button>
+      <div class="payme-box">
+        <h3>Payme orqali to'lov</h3>
+        <p>QR kodni Payme ilovasida skanerlang</p>
+        <div class="payme-qr">
+          <img src="payme_qrcode.png" alt="Payme QR kodi">
         </div>
-        <div class="karta">
-          <span id="karta2">9860 6004 0252 8258</span>
-          <button type="button" data-target="karta2">Nusxalash</button>
-        </div>
-        <div class="karta">
-          <span id="karta3">6262 5700 7433 8890</span>
-          <button type="button" data-target="karta3">Nusxalash</button>
-        </div>
-        <div class="karta">
-          <span id="karta4">4738 7200 2852 7897</span>
-          <button type="button" data-target="karta1">Nusxalash</button>
-        </div>
-        <p class="egasi">💳 Xidirova Maftunaxon</p>
 
-        <p class="eslatma">
-          📃 Chekini ham tashlab qo'yishni unutmang 📭<br>
-          Oldindan rahmat 🤝<br>
-          Kerak bo'lsam 🫡 <a href="tel:+998917428340">+998917428340</a> 📞<br>
-          Kerak bo'lsam 🫡 <a href="tel:+998(91)-742-83-40">+998917428340</a> 📞
-        </p>
+        <h4 class="payme-os">Android</h4>
+        <a class="payme-btn" href="https://play.google.com/store/apps/developer?id=Paymego" target="_blank" rel="noopener">Payme ilovasini ochish</a>
+
+        <h4 class="payme-os">iPhone</h4>
+        <a class="payme-btn ios" href="https://apps.apple.com/uz/app/id1093525667" target="_blank" rel="noopener">Payme ilovasini ochish</a>
       </div>
+
+      <h3 class="kartalar-sarlavha">Kartlarim</h3>
+      <div class="karta">
+        <span id="karta1">9860 2601 0933 5539</span>
+        <button type="button" data-target="karta1">Nusxalash</button>
+      </div>
+      <div class="karta">
+        <span id="karta2">9860 6004 0252 8258</span>
+        <button type="button" data-target="karta2">Nusxalash</button>
+      </div>
+      <div class="karta">
+        <span id="karta3">6262 5700 7433 8890</span>
+        <button type="button" data-target="karta3">Nusxalash</button>
+      </div>
+      <div class="karta">
+        <span id="karta4">4738 7200 2852 7897</span>
+        <button type="button" data-target="karta4">Nusxalash</button>
+      </div>
+      <p class="egasi">💳 Xidirova Maftunaxon</p>
+
+      <p class="eslatma">
+        📃 Chekini ham tashlab qo'yishni unutmang 📭<br>
+        Oldindan rahmat 🤝<br>
+        Kerak bo'lsam 🫡 <a href="tel:+998917428340">+998 91 742 83 40</a> 📞
+      </p>
+
       <p class="muallif">Telegram kanalim: <a href="https://t.me/pristige_ilxomjon">Telegramda yozing</a></p>
-       <p class="muallif">Telegram kanalim: <a href="https://t.me/pristige_ilxomjon">Telegramda yozing</a></p>
-      <div class="brend">PRISTIGE SALON</div><br>
+      <div class="brend">PRISTIGE SALON</div>
     </div>
   </div>
 
   <script>
-    // ---- Karta raqamini nusxalash ----
+    // Karta raqamini nusxalash
     document.querySelectorAll("button[data-target]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         var raqam = document.getElementById(btn.dataset.target).textContent.replace(/\s/g, "");
@@ -186,27 +136,6 @@
           setTimeout(function () { btn.textContent = "Nusxalash"; }, 2000);
         });
       });
-    });
-
-
-    document.getElementById("baho-yubor").addEventListener("click", function () {
-      var ism = document.getElementById("baho-ism").value.trim();
-      var fikr = document.getElementById("baho-fikr").value.trim();
-
-      if (!tanlanganBaho) { xabar.textContent = "Iltimos, yulduzchani tanlang."; return; }
-      if (!ism) { xabar.textContent = "Iltimos, ismingizni yozing."; return; }
-
-      var data = new URLSearchParams({ ism: ism, baho: tanlanganBaho, fikr: fikr });
-      xabar.textContent = "Yuborilmoqda...";
-
-      fetch(APPS_SCRIPT_URL, { method: "POST", mode: "no-cors", body: data })
-        .then(function () {
-          xabar.textContent = "Rahmat, " + ism + "! Bahoingiz qabul qilindi 🙏";
-          document.getElementById("baho-fikr").value = "";
-        })
-        .catch(function () {
-          xabar.textContent = "Xatolik bo'ldi, keyinroq urinib ko'ring.";
-        });
     });
   </script>
 </body>
